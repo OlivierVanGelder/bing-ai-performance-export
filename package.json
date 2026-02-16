@@ -1,0 +1,15 @@
+{
+  "name": "bing-ai-performance-export",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Automatische export van Bing Webmaster AI Performance via Playwright",
+  "main": "export.js",
+  "scripts": {
+    "setup": "npx playwright install",
+    "run:login": "node export.js --headful",
+    "run": "node export.js"
+  },
+  "dependencies": {
+    "playwright": "^1.50.0"
+  }
+}
